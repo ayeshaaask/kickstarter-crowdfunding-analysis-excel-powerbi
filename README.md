@@ -98,11 +98,11 @@ kickstarter-crowdfunding-analysis/
 5. Indie Rock — 65.24%
 
 **Success Rate by Goal Range:**
-- > $100,000 → 95.33%
-- $50,000 – $100,000 → 90.69%
-- $20,000 – $50,000 → 86.78%
-- $5,000 – $20,000 → 80.06%
-- < $5,000 → 24.05%
+- < $5,000 → 49.14%
+- $5,000 – $20,000 → 36.48%
+- $20,000 – $50,000 → 27.54%
+- $50,000 – $100,000 → 18.73%
+- > $100,000 → 9.03%
 
 **Key Findings:**
 - Peak Platform Activity: 2014–2015 saw the highest number of project launches
